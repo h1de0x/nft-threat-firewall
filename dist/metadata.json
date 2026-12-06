@@ -1,10 +1,10 @@
 {
   "project": "https://github.com/h1de0x/nft-threat-firewall",
-  "generated_at": "2026-12-06T07:50:25+00:00",
+  "generated_at": "2026-12-06T20:43:34+00:00",
   "table_name": "nft_threat_firewall",
   "set_name": "blocked_ipv4",
-  "total_raw_ranges": 89866,
-  "total_merged_ranges": 47650,
+  "total_raw_ranges": 90057,
+  "total_merged_ranges": 48835,
   "sources": [
     {
       "name": "dshield",
@@ -15,20 +15,20 @@
     {
       "name": "blocklist_de",
       "url": "https://lists.blocklist.de/lists/all.txt",
-      "raw_ranges": 22342,
-      "merged_ranges": 13225
+      "raw_ranges": 22763,
+      "merged_ranges": 13480
     },
     {
       "name": "ciarmy",
       "url": "https://cinsscore.com/list/ci-badguys.txt",
       "raw_ranges": 15000,
-      "merged_ranges": 11887
+      "merged_ranges": 12593
     },
     {
       "name": "bruteforceblocker",
       "url": "https://iplists.firehol.org/files/bruteforceblocker.ipset",
-      "raw_ranges": 804,
-      "merged_ranges": 794
+      "raw_ranges": 941,
+      "merged_ranges": 929
     },
     {
       "name": "cruzit_web_attacks",
@@ -51,8 +51,8 @@
     {
       "name": "greensnow",
       "url": "https://blocklist.greensnow.co/greensnow.txt",
-      "raw_ranges": 2228,
-      "merged_ranges": 2068
+      "raw_ranges": 1861,
+      "merged_ranges": 1696
     },
     {
       "name": "maltrail_scanners",

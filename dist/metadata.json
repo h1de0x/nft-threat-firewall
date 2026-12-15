@@ -1,10 +1,10 @@
 {
   "project": "https://github.com/h1de0x/nft-threat-firewall",
-  "generated_at": "2026-12-14T14:32:12+00:00",
+  "generated_at": "2026-12-15T14:10:23+00:00",
   "table_name": "nft_threat_firewall",
   "set_name": "blocked_ipv4",
-  "total_raw_ranges": 96338,
-  "total_merged_ranges": 51983,
+  "total_raw_ranges": 93930,
+  "total_merged_ranges": 51498,
   "sources": [
     {
       "name": "dshield",
@@ -15,20 +15,20 @@
     {
       "name": "blocklist_de",
       "url": "https://lists.blocklist.de/lists/all.txt",
-      "raw_ranges": 25512,
-      "merged_ranges": 16338
+      "raw_ranges": 24923,
+      "merged_ranges": 15789
     },
     {
       "name": "ciarmy",
       "url": "https://cinsscore.com/list/ci-badguys.txt",
       "raw_ranges": 15000,
-      "merged_ranges": 12356
+      "merged_ranges": 12452
     },
     {
       "name": "bruteforceblocker",
       "url": "https://iplists.firehol.org/files/bruteforceblocker.ipset",
-      "raw_ranges": 1797,
-      "merged_ranges": 1784
+      "raw_ranges": 1805,
+      "merged_ranges": 1791
     },
     {
       "name": "cruzit_web_attacks",
@@ -39,20 +39,20 @@
     {
       "name": "et_compromised",
       "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
-      "raw_ranges": 1801,
-      "merged_ranges": 1789
+      "raw_ranges": 1777,
+      "merged_ranges": 1764
     },
     {
       "name": "bds_atif",
       "url": "https://www.binarydefense.com/banlist.txt",
-      "raw_ranges": 1727,
-      "merged_ranges": 1592
+      "raw_ranges": 691,
+      "merged_ranges": 625
     },
     {
       "name": "greensnow",
       "url": "https://blocklist.greensnow.co/greensnow.txt",
-      "raw_ranges": 2128,
-      "merged_ranges": 2054
+      "raw_ranges": 1991,
+      "merged_ranges": 1942
     },
     {
       "name": "maltrail_scanners",
@@ -63,8 +63,8 @@
     {
       "name": "ipsum_3",
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
-      "raw_ranges": 17601,
-      "merged_ranges": 11836
+      "raw_ranges": 16971,
+      "merged_ranges": 11313
     }
   ],
   "failed_sources": [],

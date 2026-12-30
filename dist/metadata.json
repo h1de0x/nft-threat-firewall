@@ -1,34 +1,34 @@
 {
   "project": "https://github.com/h1de0x/nft-threat-firewall",
-  "generated_at": "2026-12-29T20:10:39+00:00",
+  "generated_at": "2026-12-30T19:44:10+00:00",
   "table_name": "nft_threat_firewall",
   "set_name": "blocked_ipv4",
-  "total_raw_ranges": 103939,
-  "total_merged_ranges": 56747,
+  "total_raw_ranges": 104752,
+  "total_merged_ranges": 56307,
   "sources": [
     {
       "name": "dshield",
       "url": "https://feeds.dshield.org/block.txt",
       "raw_ranges": 40,
-      "merged_ranges": 40
+      "merged_ranges": 39
     },
     {
       "name": "blocklist_de",
       "url": "https://lists.blocklist.de/lists/all.txt",
-      "raw_ranges": 26460,
-      "merged_ranges": 17055
+      "raw_ranges": 27132,
+      "merged_ranges": 17937
     },
     {
       "name": "ciarmy",
       "url": "https://cinsscore.com/list/ci-badguys.txt",
       "raw_ranges": 15000,
-      "merged_ranges": 12886
+      "merged_ranges": 12322
     },
     {
       "name": "bruteforceblocker",
       "url": "https://iplists.firehol.org/files/bruteforceblocker.ipset",
-      "raw_ranges": 1868,
-      "merged_ranges": 1856
+      "raw_ranges": 1877,
+      "merged_ranges": 1865
     },
     {
       "name": "cruzit_web_attacks",
@@ -39,20 +39,20 @@
     {
       "name": "et_compromised",
       "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
-      "raw_ranges": 1865,
-      "merged_ranges": 1850
+      "raw_ranges": 1856,
+      "merged_ranges": 1844
     },
     {
       "name": "bds_atif",
       "url": "https://www.binarydefense.com/banlist.txt",
-      "raw_ranges": 5108,
-      "merged_ranges": 4298
+      "raw_ranges": 5331,
+      "merged_ranges": 4467
     },
     {
       "name": "greensnow",
       "url": "https://blocklist.greensnow.co/greensnow.txt",
-      "raw_ranges": 2075,
-      "merged_ranges": 1973
+      "raw_ranges": 2047,
+      "merged_ranges": 1931
     },
     {
       "name": "maltrail_scanners",
@@ -63,8 +63,8 @@
     {
       "name": "ipsum_3",
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt",
-      "raw_ranges": 20791,
-      "merged_ranges": 14175
+      "raw_ranges": 20737,
+      "merged_ranges": 13727
     }
   ],
   "failed_sources": [],
